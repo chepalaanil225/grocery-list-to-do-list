@@ -4,6 +4,8 @@ while True:
     #show menu 
     print("\n-- Grocery/ To-Do List ---") 
     print("1. Add item") 
+    #for to do - add task,view list,remove tasks,exit.
+    
     print("2. View list") 
     print("3. Remove item") 
     print("4. Exit") 
@@ -43,3 +45,4 @@ while True:
     else:
         print("Invalid choice, please try again.")    
              
+
